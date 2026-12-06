@@ -1,3 +1,5 @@
+![Capybara Powered](https://img.shields.io/badge/Powered_by-Capybara_Energy_🦫-4CAF50?style=for-the-badge)
+
 ### Hi there, I'm Henri Renato Landgraf Bueno 👋
 
 I am a Software Engineering Cadet at **42 Firenze** 🇮🇹 (Intra: `@hlandgra`). 
