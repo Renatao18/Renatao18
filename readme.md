@@ -1,7 +1,5 @@
 ### Hi there, I'm Henri Renato Landgraf Bueno 👋
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4CAF50&vCenter=true&width=550&lines=Software+Engineering+Cadet+%4042Firenze+%F0%9F%87%AE%F0%9F%87%B9;Debugging+segmentation+faults+in+C...;Currently+working+on+get_next_line;Powered+by+Capybara+Energy+%F0%9F%A6%AB)](https://git.io/typing-svg)
-
 I am a Cadet at **42 Firenze** 🇮🇹 (Intra: `@hlandgra`). After completing the **July 2026 Piscine** and starting the **Common Core**, I am diving deep into low-level programming, memory management, and Unix systems.
 
 - 🔭 **Currently working on:** `get_next_line` — reading a line from a file descriptor in C.
